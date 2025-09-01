@@ -1,0 +1,18 @@
+{
+  "Performance": [
+    {"issue": "Slow load", "free_fix": "Compress images with Squoosh (OSS)"},
+    {"issue": "Uncached assets", "free_fix": "Enable browser caching with .htaccess rules"}
+  ],
+  "SEO": [
+    {"issue": "Missing meta description", "free_fix": "Write concise < 160 char summaries"},
+    {"issue": "No sitemap", "free_fix": "Generate free sitemap.xml with online tool"}
+  ],
+  "Accessibility": [
+    {"issue": "No alt text", "free_fix": "Add descriptive alt attributes"},
+    {"issue": "Low contrast text", "free_fix": "Use WebAIM contrast checker and adjust colors"}
+  ],
+  "Conversion": [
+    {"issue": "Weak CTA", "free_fix": "Rewrite CTA as action-oriented (e.g., 'Get My Free Quote')"},
+    {"issue": "No trust signals", "free_fix": "Add testimonials or Google Reviews embed"}
+  ]
+}
